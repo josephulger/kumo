@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kumo'yu indir</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#06161d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kumo'yu indir">
+  <meta property="og:description" content="Windows için Kumo kurulumu.">
+  <meta property="og:image" content="https://josephulger.github.io/kumo/resim/onizleme.jpg">
+  <meta property="og:url" content="https://josephulger.github.io/kumo/indir/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../stil.css">
+  <script>
+    if (matchMedia('(pointer: coarse)').matches && !matchMedia('(pointer: fine)').matches) document.documentElement.classList.add('dokunmatik')
+  </script>
+</head>
+<body class="sayfa-indir">
+  <header class="ust">
+    <a class="marka" href="../"><img src="../favicon.png" alt="" width="28" height="28">Kumo</a>
+  </header>
+
+  <main class="indir">
+    <p class="jp" aria-hidden="true">くも</p>
+    <h1 class="masaustu-yalniz">Kumo indiriliyor</h1>
+    <h1 class="telefon-baslik" hidden>Kumo</h1>
+    <div class="indir-yedek masaustu-yalniz">
+      <span>Başlamadıysa</span>
+      <a class="dugme" id="indir" href="https://github.com/josephulger/kumo/releases/latest/download/Kumo-Kurulum.exe">Kumo-Kurulum.exe</a>
+    </div>
+    <p class="telefon">Kumo bir Windows uygulaması. Bu bağlantıyı bilgisayarında aç.</p>
+
+    <ol class="adimlar">
+      <li>
+        <h2>Windows uyarırsa</h2>
+        <p>Mavi bir uyarı penceresi açılırsa önce Ek bilgi'ye, sonra Yine de çalıştır'a tıkla.</p>
+        <p class="ingilizce">İngilizce Windows'ta: More info › Run anyway</p>
+      </li>
+      <li>
+        <h2>Kur</h2>
+        <p>Sonraki ile ilerle. Kurulum bitince Kumo açılır.</p>
+        <img src="../resim/kurulum.png" width="596" height="463" loading="lazy" alt="Kumo kurulum yardımcısının ilk sayfası">
+      </li>
+      <li>
+        <h2>Kodunu gir</h2>
+        <p>Sana gönderilen, KUMO- ile başlayan kodu yaz.</p>
+        <img class="kilit-resmi" src="../resim/kilit.jpg" width="780" height="306" loading="lazy" alt="Kumo'nun etkinleştirme kodu ekranı">
+      </li>
+    </ol>
+  </main>
+
+  <footer class="alt">
+    <div class="alt-ic">
+      <span>Kumo · Windows 10 ve 11</span>
+      <span>Kayıtların kendi bilgisayarında durur.</span>
+    </div>
+  </footer>
+
+  <script>
+    if (document.documentElement.classList.contains('dokunmatik')) {
+      document.body.classList.add('dokunmatik')
+      document.querySelector('.telefon-baslik').hidden = false
+    } else if (location.hash !== '#bak') {
+      setTimeout(() => { location.href = document.getElementById('indir').href }, 700)
+    }
+  </script>
+</body>
+</html>
