@@ -54,6 +54,36 @@ a { color: inherit; }
 
 .marka img { width: 28px; height: 28px; border-radius: 7px; }
 
+.ust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ust-bag {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--cizgi);
+  background: rgb(6 22 29 / .35);
+  font-weight: 600;
+  font-size: .95rem;
+  text-decoration: none;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+
+.ust-bag:hover { border-color: rgb(255 255 255 / .3); background: rgb(6 22 29 / .55); }
+.ust-bag:focus-visible { outline: 2px solid var(--seftali); outline-offset: 3px; }
+
+.giris-indir {
+  margin: 28px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  color: var(--metin-2);
+  font-size: .95rem;
+}
+
 .giris {
   position: relative;
   padding: clamp(110px, 16vh, 160px) clamp(20px, 4vw, 48px) clamp(64px, 10vh, 120px);
